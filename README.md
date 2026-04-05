@@ -6,7 +6,7 @@
 [![Dataset](https://img.shields.io/badge/Dataset-HAM10000-red.svg)](https://www.kaggle.com/datasets/kmader/skin-cancer-mnist-ham10000)
 
 > **Master's Thesis — National University of Computer & Emerging Sciences (FAST), CFD Campus**  
-> **Author:** Enarat Fatima | **Supervisor:** Dr. Muhammad Fayyaz | **Semester:** Fall 2025
+> **Author:** Enarat Fatima | **Supervisor:** Dr. Muhammad Fayyaz | 2026
 
 ---
 
@@ -26,7 +26,7 @@ This repository contains the complete implementation of **ICAL (Imbalance-Consci
 | Min Recall | **0.8178** | 0.7480 | +0.070 |
 | VASC Recall | **86.4%** | 75.8% | +10.6% |
 | DF Recall | **86.3%** | 78.4% | +7.9% |
-| Accuracy | **85.7%** | 85.1% | +0.6% |
+| Accuracy | **86.6%** | 85.1% | +0.6% |
 | Data Used | **27.9%** | 27.9% | — |
 | Augmentation | **None** | None | — |
 
@@ -125,7 +125,7 @@ ical_project/
     ├── exp6_efficiency/             # Learning curve plots
     ├── exp7_minority/               # Minority class recovery plots
     ├── our_model/                   # Proposed model (MambaOut+ICAL, 3 seeds)
-    └── thesis_figures_final/        # Publication-ready figures (11 total)
+    └── 
 ```
 
 ---
@@ -435,7 +435,7 @@ Install with: `pip install -r requirements.txt`
 If you use this code or results in your research, please cite:
 
 ```bibtex
-@mastersthesis{fatima2025ical,
+@mastersthesis{fatima2026ical,
   title      = {Imbalance-Conscious Active Learning for Skin Lesion Classification},
   author     = {Enarat Fatima},
   school     = {National University of Computer and Emerging Sciences, CFD Campus},
@@ -443,12 +443,6 @@ If you use this code or results in your research, please cite:
   supervisor = {Dr. Muhammad Fayyaz}
 }
 ```
-
----
-
-## License
-
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
 
 ---
 
