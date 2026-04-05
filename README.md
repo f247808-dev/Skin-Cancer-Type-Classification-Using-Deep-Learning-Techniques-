@@ -382,25 +382,9 @@ for x_emb in embeddings_unlabeled:
 
 ---
 
-## Comparison with Prior Work
 
-| Study | Data | Accuracy | F1† | VASC Recall |
-|-------|------|----------|-----|-------------|
-| **ICAL (Proposed)** | **27.9%** | **85.7%** | **0.7918 (Macro)** | **86.4%** |
-| Houssein et al. 2024 | 100% | 98.50% | 98.48%† | — |
-| Tahir et al. 2023 + SMOTE | 100% | 94.17% | 93.93%† | — |
-| Alharbi et al. 2024 | 100% | 86.00% | 86.00%† | 86.0% |
-| Nie et al. 2022 | 100% | 89.48% | 89.09%† | — |
-| Jayaseeli et al. 2025 | 100% | 98.15% | 80.09%† | 45.4% |
 
-†Weighted F1 — inflated by NV majority class, not directly comparable to Macro F1.
 
-**Key differentiators:**
-- Only framework achieving >86% recall on both rarest classes (VASC, DF) without augmentation
-- Only framework using active learning — operates under realistic annotation budget constraints
-- Reports Macro F1 rather than Weighted F1 for transparent imbalanced evaluation
-
----
 
 ## Reproducibility Notes
 
